@@ -1,6 +1,6 @@
 <?php // Scripts and styles are added in AdminSettingsController::index() ?>
 <div id="drawio" class="section section-drawio">
-    <h2>Diagramming</h2>
+    <h2><?php p($l->t('Diagramming'));?></h2>
 
     <div class="drawio-setting">
         <?php p($l->t("When you upgraded from a version older than 4.3.0 you may have to fix the Nextcloud MIME type settings. Please see the instructions at GitHub:")) ?>
