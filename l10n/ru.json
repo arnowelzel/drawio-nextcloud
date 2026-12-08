@@ -55,6 +55,19 @@
     "Enable diagram previews?" : "Включить предварительный просмотр диаграмм?",
     "Note: Disable previews to save storage space used to store diagram preview images" : "Примечание: Отключите предварительный просмотр, чтобы сэкономить место на диске, используемом для хранения изображений предварительного просмотра диаграмм.",
     "draw.io Configuration" : "draw.io Конфигурация",
-    "Save" : "Сохранить"
+    "Save" : "Сохранить",
+    "Activate offline mode?" : "Включить автономный режим?",
+    "Configuration error:" : "Ошибка настройки:",
+    "Edit diagram" : "Изменить диаграмму",
+    "Editor URL" : "URL редактора",
+    "Editor configuration" : "Настройки редактора",
+    "Enable whiteboards?" : "Включить доски?",
+    "New Diagram" : "Новая диаграмма",
+    "New Whiteboard" : "Новая доска",
+    "Note: Disabling whiteboards hides the 'New Whiteboard' option from the file creation menu. Existing whiteboard files can still be opened." : "При отключении досок пункт «Новая доска» исчезнет из меню создания файлов. Уже созданные доски по-прежнему можно будет открыть.",
+    "Theme" : "Тема",
+    "When the \"offline mode\" is active, this disables all remote operations and features to protect the users privacy. The editor will then also only be in English, even if you set a different language manually." : "Автономный режим отключает операции и функции, которые требуют подключения к сети, для защиты приватности. В этом режиме редактор работает на английском даже при ручном выборе другого языка.",
+    "When you upgraded from a version older than 4.3.0 you may have to fix the Nextcloud MIME type settings. Please see the instructions at GitHub:" : "При обновлении с версии ниже 4.3.0 может потребоваться исправить настройки MIME-типов в Nextcloud. Инструкция на GitHub:",
+    "Diagramming" : "Диаграммы"
 },"pluralForm" :"nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);"
 }

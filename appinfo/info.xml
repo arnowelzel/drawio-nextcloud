@@ -3,7 +3,9 @@
 	  xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>drawio</id>
     <name>Diagramming</name>
+    <name lang="ru">Диаграммы Draw.io</name>
     <summary>Create and edit diagrams and whiteboards in Nextcloud</summary>
+    <summary lang="ru">Создание диаграмм и досок в Nextcloud</summary>
     <description><![CDATA[Integrates the diagrams.net diagram editor with Nextcloud. Users can create and edit .drawio diagrams and .dwb whiteboards directly within the Nextcloud file manager.
 
 **Features:**
@@ -15,6 +17,7 @@
 - Supports public share links (read-only and editable)
 - Offline mode for privacy-sensitive deployments
 - Configurable editor URL for self-hosted diagrams.net instances]]></description>
+    <description lang="ru">Добавляет создание, просмотр и редактирование диаграмм Draw.io и досок в Nextcloud. Диаграммы хранятся как обычные файлы Nextcloud, поэтому их можно открывать из списка файлов и предоставлять к ним общий доступ.</description>
     <version>4.3.11</version>
     <licence>agpl</licence>
     <author>Arno Welzel</author>

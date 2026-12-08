@@ -1,6 +1,6 @@
 <?php // Scripts and styles are added in PersonalSettingsController::index() ?>
 <div id="drawio" class="section section-drawio">
-    <h2>Diagramming</h2>
+    <h2><?php p($l->t('Diagramming'));?></h2>
 
     <div class="drawio-setting">
         <label for="theme"><?php p($l->t("Theme")) ?></label>
